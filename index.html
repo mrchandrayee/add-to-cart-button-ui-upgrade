@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium animated add to cart button UI built with HTML, CSS and JavaScript.">
+<title>Add to Cart Button UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>ADD TO CART BUTTON<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo-section">
+    <h2>BASIC ADD TO CART BUTTON</h2>
+    <div class="basic-stage">
+      <button class="cart-button basic-button" type="button" data-cart-button="basic" aria-live="polite">
+        <span class="button-icon cart-outline" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        </span>
+        <span class="button-label">Add to Cart</span>
+        <span class="success-icon" aria-hidden="true">✓</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="demo-section premium-section">
+    <h2>PREMIUM ADD TO CART BUTTON</h2>
+    <div class="premium-stage">
+      <button class="cart-button premium-button" type="button" data-cart-button="premium" aria-live="polite">
+        <span class="premium-cart" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        </span>
+        <span class="premium-label">Add to Cart</span>
+        <span class="premium-arrow" aria-hidden="true">→</span>
+        <span class="premium-check" aria-hidden="true">✓</span>
+        <span class="success-label">Added to Cart</span>
+        <span class="success-cart" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        </span>
+        <span class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="code-preview" aria-label="HTML CSS and JavaScript code preview">
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;button class="premium-button"&gt;
+  &lt;span class="premium-cart"&gt;
+    &lt;svg viewBox="0 0 24 24"&gt;...&lt;/svg&gt;
+  &lt;/span&gt;
+  &lt;span class="premium-label"&gt;
+    Add to Cart
+  &lt;/span&gt;
+  &lt;span class="premium-arrow"&gt;→&lt;/span&gt;
+  &lt;span class="premium-check"&gt;✓&lt;/span&gt;
+  &lt;span class="success-label"&gt;
+    Added to Cart
+  &lt;/span&gt;
+&lt;/button&gt;</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-button {
+  background: linear-gradient(
+    110deg, #7154f5, #3687f5);
+  border-radius: 12px;
+  box-shadow: 0 5px 12px #6249df35;
+  transition: all .35s ease;
+}
+.premium-button.is-added {
+  background: linear-gradient(
+    110deg, #16b879, #13bd86);
+}
+.premium-button:hover {
+  transform: translateY(-2px);
+}</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML / CSS</span></div>
+      <pre><code>.basic-button.is-added {
+  background: #2db879;
+}
+.basic-button.is-added .cart-outline {
+  opacity: 0;
+  transform: scale(.5);
+}
+.basic-button.is-added .success-icon {
+  opacity: 1;
+  transform: scale(1);
+}</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i><span>JavaScript</span></div>
+      <pre><code>button.addEventListener("click", () =&gt; {
+  button.classList.add("is-added");
+  button.setAttribute("aria-label",
+    "Added to Cart. Click to remove.");
+});
+button.addEventListener("click", () =&gt; {
+  // Toggle the cart state for this demo.
+});</code></pre>
+    </div>
+  </section>
+
+  <p class="hint">CLICK THE BUTTONS TO PREVIEW THE ADD-TO-CART ANIMATION · CLICK AGAIN TO RESET</p>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
